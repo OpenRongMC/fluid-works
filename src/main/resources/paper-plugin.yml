@@ -1,0 +1,14 @@
+name: DelightFluids
+version: "1.0.0"
+main: delight.fluidworks.FluidPlugin
+api-version: "1.20"
+folia-supported: true
+authors:
+  - "爱玩电脑的小融融"
+description: "Fluid registry and tanks for Farmer's Delight. Stores 16 buckets, or 64 bottles."
+dependencies:
+  server:
+    CraftEngine:
+      load: BEFORE
+      required: true
+      join-classpath: true

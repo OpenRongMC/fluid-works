@@ -1,0 +1,11 @@
+# One bucket is 1000 units. A tank holds 16000 units, which is 16 buckets or 64 bottles.
+fluids:
+  water:
+    bucket: minecraft:water_bucket
+    bottle: ""
+  lava:
+    bucket: minecraft:lava_bucket
+    bottle: ""
+  milk:
+    bucket: minecraft:milk_bucket
+    bottle: farmersdelight:milk_bottle
